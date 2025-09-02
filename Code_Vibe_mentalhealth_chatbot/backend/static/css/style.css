@@ -1,0 +1,13 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+#chat-box {
+    border: 1px solid #ccc;
+    width: 50%;
+    margin: 20px auto;
+    padding: 10px;
+    min-height: 200px;
+}

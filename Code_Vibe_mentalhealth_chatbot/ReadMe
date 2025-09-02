@@ -1,0 +1,47 @@
+mental_health_chatbot/
+│
+├── backend/
+│   ├── app.py                # Flask app
+│   ├── chatbot_logic.py      # Mood detection & recommendation
+│   ├── requirements.txt      # Python dependencies
+│   ├── templates/
+│   │   └── index.html        # Frontend HTML
+│   └── static/
+│       ├── css/
+│       │   └── style.css     # Styling
+│       └── js/
+│           └── script.js     # Frontend JS
+│
+└── database/
+    ├── schema.sql            # DB tables
+    └── seed.sql              # Optional sample data
+
+
+
+# Usage
+
+##Run the App
+
+1. Activate environment:
+
+conda activate mental_health_chatbot
+
+
+2.Navigate to backend folder:
+
+cd mental_health_chatbot/backend
+
+
+3.Run Flask:
+
+python app.py
+
+
+Open http://127.0.0.1:5000 in your browser.
+
+
+; cd D:\PLP2025\CondaVScode
+; conda create -n mental_health_chatbot python=3.10
+; conda activate mental_health_chatbot
+
+
